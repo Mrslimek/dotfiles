@@ -243,6 +243,8 @@ default_floating_size_px = { width = 1280, height = 720 }
 # Per-workspace layout toggle. Scrolling tiles windows in a strip, so nothing
 # overlaps and every window is visible in the overview preview (the strip pans).
 "Mod+L" = "workspace-set-layout toggle stacking scrolling"
+# Expose-style overview (UmbrelSpace plugin panel)
+"Mod+D" = "spawn noctalia msg panel-toggle mrslimek/umbrielspace:expose"
 
 # The compositor has built-in Mod+left-drag to move and Mod+right-drag to resize
 # floating windows; no separate mouse dispatcher is required.
