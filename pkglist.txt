@@ -19,7 +19,6 @@ bluez-utils
 btop
 chromium
 claude-code-stable-bin
-claude-desktop
 cmatrix
 codegraph-bin
 cpupower

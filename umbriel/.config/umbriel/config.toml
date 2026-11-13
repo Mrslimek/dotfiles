@@ -295,8 +295,6 @@ default_floating_size_px = { width = 1280, height = 720 }
 "Mod+Shift+W" = "window-restore-from-scratchpad special"
 # Show scratchpad members one at a time, cycling — no overlapping windows
 "Mod+Alt+Space" = "scratchpad-window-show-next special"
-# Inventory peek: toast with the current pad contents
-"Mod+Ctrl+S" = "spawn /home/viktor/dotfiles/local-bin/.local/bin/spad --notify"
 
 [include.optional]
 files = ["noctalia.toml"]
