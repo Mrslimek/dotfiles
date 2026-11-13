@@ -114,8 +114,9 @@ buttons = ["minimize", "maximize", "close"]
 # Symbols appear on hover instead of always, keeping the bar clean.
 button_glyph = "hover"
 
+# Compositor blur backs the translucent (glass) shell panels.
 [appearance.blur]
-enabled = false
+enabled = true
 
 # Stacking layout: every window floats and overlaps, so shadows separate layers.
 [appearance.shadow]
@@ -201,6 +202,10 @@ opacity = 0.90
 [[window_rule]]
 match.is_focused = true
 opacity = 1.0
+
+# Blur backs translucent shell panels; ordinary windows stay crisp (no "soap").
+[[window_rule]]
+blur = false
 
 # Picture-in-picture: retain the 25% width intent and place near bottom-right.
 # Umbriel does not expose a keep_aspect_ratio rule; the client controls its ratio.
