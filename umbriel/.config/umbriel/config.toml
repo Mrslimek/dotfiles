@@ -207,6 +207,13 @@ opacity = 1.0
 [[window_rule]]
 blur = false
 
+# Noctalia's floating panels (incl. the UmbrelSpace expose overlay) blur the
+# live content behind them; optimized blur would show only the wallpaper.
+[[layer_rule]]
+match.namespace = "^noctalia-panel$"
+blur = true
+blur_optimized = false
+
 # Picture-in-picture: retain the 25% width intent and place near bottom-right.
 # Umbriel does not expose a keep_aspect_ratio rule; the client controls its ratio.
 [[window_rule]]
