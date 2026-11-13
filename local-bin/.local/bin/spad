@@ -1,0 +1,12 @@
+#!/bin/sh
+# List scratchpad members; --notify shows the list as a Noctalia toast.
+members=$(umbriel windows --json | python3 -c '
+import json,sys
+ms=[(x.get("title") or x["app_id"]).strip() for x in json.load(sys.stdin) if x.get("scratchpad")]
+print("  ·  ".join(ms) if ms else "пусто")
+')
+if [ "${1:-}" = "--notify" ]; then
+    noctalia msg notification-show "Scratchpad" "$members"
+else
+    printf '%s\n' "$members"
+fi
