@@ -1,5 +1,4 @@
 [Default Applications]
-# ===== Браузер (Zen) =====
 x-scheme-handler/http=zen.desktop
 x-scheme-handler/https=zen.desktop
 x-scheme-handler/chrome=zen.desktop
@@ -10,11 +9,7 @@ application/x-extension-shtml=zen.desktop
 application/xhtml+xml=zen.desktop
 application/x-extension-xhtml=zen.desktop
 application/x-extension-xht=zen.desktop
-
-# ===== Прочие URL-схемы =====
 x-scheme-handler/zcode=zcode.desktop
-
-# ===== Видео → mpv =====
 video/mp4=mpv.desktop
 video/mpeg=mpv.desktop
 video/x-mpeg=mpv.desktop
@@ -42,8 +37,6 @@ application/ogg=mpv.desktop
 application/x-ogg=mpv.desktop
 application/x-matroska=mpv.desktop
 application/x-shockwave-flash=mpv.desktop
-
-# ===== Аудио → mpv =====
 audio/mpeg=mpv.desktop
 audio/mp3=mpv.desktop
 audio/x-mp3=mpv.desktop
@@ -72,8 +65,6 @@ audio/basic=mpv.desktop
 audio/x-musepack=mpv.desktop
 audio/x-tta=mpv.desktop
 audio/x-wavpack=mpv.desktop
-
-# ===== Изображения → imv =====
 image/png=imv.desktop
 image/jpeg=imv.desktop
 image/jpg=imv.desktop
@@ -99,8 +90,6 @@ image/x-tga=imv.desktop
 image/vnd.microsoft.icon=imv.desktop
 image/x-icon=imv.desktop
 image/jxl=imv.desktop
-
-# ===== PDF → Zen (браузер) =====
 application/pdf=zen.desktop
 application/x-pdf=zen.desktop
 application/x-bzpdf=zen.desktop
@@ -108,26 +97,27 @@ application/x-gzpdf=zen.desktop
 application/postscript=zen.desktop
 image/vnd.djvu=zen.desktop
 image/x.djvu=zen.desktop
-
-# ===== Директории / файловый менеджер → Nautilus =====
-inode/directory=org.gnome.Nautilus.desktop
-inode/mount-point=org.gnome.Nautilus.desktop
-x-scheme-handler/file=org.gnome.Nautilus.desktop
-
-# ===== Архивы → Nautilus (интеграция с File Roller) =====
-application/zip=org.gnome.FileRoller.desktop
-application/x-zip=org.gnome.FileRoller.desktop
-application/x-zip-compressed=org.gnome.FileRoller.desktop
-application/x-tar=org.gnome.FileRoller.desktop
-application/x-gtar=org.gnome.FileRoller.desktop
-application/x-bzip2=org.gnome.FileRoller.desktop
-application/gzip=org.gnome.FileRoller.desktop
-application/x-7z-compressed=org.gnome.FileRoller.desktop
-application/x-rar=org.gnome.FileRoller.desktop
-application/x-rar-compressed=org.gnome.FileRoller.desktop
-application/x-xz=org.gnome.FileRoller.desktop
-
-# ===== Текст/код → Zed (как было) =====
+inode/directory=dev.noctalia.luciole.desktop;
+inode/mount-point=dev.noctalia.luciole.desktop;
+x-scheme-handler/file=dev.noctalia.luciole.desktop;
+application/zip=dev.noctalia.luciole.desktop;
+application/x-zip=dev.noctalia.luciole.desktop;
+application/x-zip-compressed=dev.noctalia.luciole.desktop;
+application/x-tar=dev.noctalia.luciole.desktop;
+application/x-gtar=dev.noctalia.luciole.desktop;
+application/x-7z-compressed=dev.noctalia.luciole.desktop;
+application/vnd.rar=dev.noctalia.luciole.desktop;
+application/x-rar=dev.noctalia.luciole.desktop;
+application/x-rar-compressed=dev.noctalia.luciole.desktop;
+application/x-compressed-tar=dev.noctalia.luciole.desktop;
+application/x-bzip2-compressed-tar=dev.noctalia.luciole.desktop;
+application/x-bzip-compressed-tar=dev.noctalia.luciole.desktop;
+application/x-xz-compressed-tar=dev.noctalia.luciole.desktop;
+application/x-zstd-compressed-tar=dev.noctalia.luciole.desktop;
+application/gzip=dev.noctalia.luciole.desktop;
+application/x-bzip2=dev.noctalia.luciole.desktop;
+application/x-xz=dev.noctalia.luciole.desktop;
+application/zstd=dev.noctalia.luciole.desktop;
 text/plain=dev.zed.Zed.desktop
 text/css=dev.zed.Zed.desktop
 text/javascript=dev.zed.Zed.desktop
@@ -144,11 +134,10 @@ text/yaml=dev.zed.Zed.desktop
 application/json=dev.zed.Zed.desktop
 application/xml=dev.zed.Zed.desktop
 application/javascript=dev.zed.Zed.desktop
-
-# ===== Magnet/torrent → qBittorrent =====
 application/x-bittorrent=org.qbittorrent.qBittorrent.desktop
 x-scheme-handler/magnet=org.qbittorrent.qBittorrent.desktop
 x-scheme-handler/postman=Postman.desktop
+application/x-msdownload=wine.desktop
 
 [Added Associations]
 x-scheme-handler/http=zen.desktop;
@@ -161,3 +150,4 @@ application/x-extension-shtml=zen.desktop;
 application/xhtml+xml=zen.desktop;
 application/x-extension-xhtml=zen.desktop;
 application/x-extension-xht=zen.desktop;
+application/x-msdownload=wine.desktop;

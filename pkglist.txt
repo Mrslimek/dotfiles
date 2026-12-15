@@ -13,12 +13,10 @@ base
 base-devel
 bat
 bibata-cursor-theme-bin
-blender
 bluez
 bluez-utils
 btop
 chromium
-claude-code-stable-bin
 cmatrix
 codegraph-bin
 cpupower
@@ -63,6 +61,8 @@ hid-tools
 htop
 imv
 inotify-tools
+iperf3
+iw
 iwd
 keepassxc
 keyd
@@ -80,16 +80,15 @@ linux-firmware
 linux-headers
 localsend-bin
 lsof
+luciole
 man-db
 mangohud
 micro
-moonlight-qt-axi-appimage
 mpc
 mpd-mpris
 mpv
-nautilus
 networkmanager
-noctalia-git
+noctalia
 noctalia-greeter
 nodejs
 noto-fonts-emoji
@@ -97,8 +96,8 @@ ntfs-3g
 nvme-cli
 nwg-look
 obsidian
+openai-codex-bin
 openvpn
-ox-bin
 pacman-contrib
 papirus-icon-theme
 paru
@@ -109,7 +108,6 @@ pipewire-jack
 pipewire-pulse
 playerctl
 poppler-glib
-postman-bin
 power-profiles-daemon
 powertop
 protontricks
@@ -125,6 +123,7 @@ ryzenadj
 ryzen_smu-dkms-git
 satty
 sbctl
+scrcpy
 seahorse
 sl
 slurp
@@ -136,8 +135,7 @@ stow
 sudo
 syncthing
 sysstat
-tableplus
-telegram-desktop
+tailscale
 terminus-font
 ttf-hack-nerd
 ttf-nerd-fonts-symbols
@@ -146,7 +144,7 @@ ttf-opensans
 tumbler
 turbostat
 udiskie
-umbriel-git
+umbriel
 usbutils
 uv
 uwsm
@@ -165,6 +163,7 @@ winetricks
 wireplumber
 wl-color-picker
 wlopm
+xdg-desktop-portal-umbriel
 xdg-utils
 xf86-video-amdgpu
 xorg-xhost

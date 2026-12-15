@@ -89,7 +89,7 @@ scroll_factor = 1.0
 # map_to_output = "HDMI-A-1"
 
 [input.focus]
-follows_mouse = true
+follows_mouse = "off"
 # Hovering focuses but does not raise: sweeping the pointer across a window
 # underneath can no longer bury the window above it. Clicks and keybinds raise.
 hover_raises = false
@@ -237,7 +237,7 @@ default_floating_size_px = { width = 1280, height = 720 }
 # Launchers
 "Mod+T" = "spawn ghostty"
 "Mod+grave" = "spawn ghostty +toggle-quick-terminal"
-"Mod+F" = "spawn nautilus"
+"Mod+F" = "spawn luciole"
 "Mod+B" = "spawn zen-browser"
 
 # Vicinae
@@ -281,34 +281,34 @@ default_floating_size_px = { width = 1280, height = 720 }
 "Alt+Shift+2" = 'spawn grim -g "$(slurp)" - | satty --filename -'
 
 # Workspaces: fixed 1..10 inventory on each output.
-"Mod+1" = "workspace-switch 1"
-"Mod+2" = "workspace-switch 2"
-"Mod+3" = "workspace-switch 3"
-"Mod+4" = "workspace-switch 4"
-"Mod+5" = "workspace-switch 5"
-"Mod+6" = "workspace-switch 6"
-"Mod+7" = "workspace-switch 7"
-"Mod+8" = "workspace-switch 8"
-"Mod+9" = "workspace-switch 9"
-"Mod+0" = "workspace-switch 10"
+"Mod+1" = "workspace-switch --index 1"
+"Mod+2" = "workspace-switch --index 2"
+"Mod+3" = "workspace-switch --index 3"
+"Mod+4" = "workspace-switch --index 4"
+"Mod+5" = "workspace-switch --index 5"
+"Mod+6" = "workspace-switch --index 6"
+"Mod+7" = "workspace-switch --index 7"
+"Mod+8" = "workspace-switch --index 8"
+"Mod+9" = "workspace-switch --index 9"
+"Mod+0" = "workspace-switch --index 10"
 
-"Mod+Shift+1" = "window-move-to-workspace-silent 1"
-"Mod+Shift+2" = "window-move-to-workspace-silent 2"
-"Mod+Shift+3" = "window-move-to-workspace-silent 3"
-"Mod+Shift+4" = "window-move-to-workspace-silent 4"
-"Mod+Shift+5" = "window-move-to-workspace-silent 5"
-"Mod+Shift+6" = "window-move-to-workspace-silent 6"
-"Mod+Shift+7" = "window-move-to-workspace-silent 7"
-"Mod+Shift+8" = "window-move-to-workspace-silent 8"
-"Mod+Shift+9" = "window-move-to-workspace-silent 9"
-"Mod+Shift+0" = "window-move-to-workspace-silent 10"
+"Mod+Shift+1" = "window-move-to-workspace-silent --index 1"
+"Mod+Shift+2" = "window-move-to-workspace-silent --index 2"
+"Mod+Shift+3" = "window-move-to-workspace-silent --index 3"
+"Mod+Shift+4" = "window-move-to-workspace-silent --index 4"
+"Mod+Shift+5" = "window-move-to-workspace-silent --index 5"
+"Mod+Shift+6" = "window-move-to-workspace-silent --index 6"
+"Mod+Shift+7" = "window-move-to-workspace-silent --index 7"
+"Mod+Shift+8" = "window-move-to-workspace-silent --index 8"
+"Mod+Shift+9" = "window-move-to-workspace-silent --index 9"
+"Mod+Shift+0" = "window-move-to-workspace-silent --index 10"
 
 # Special workspace -> named scratchpad
 "Mod+S" = "scratchpad-toggle special"
 "Mod+Shift+S" = "window-move-to-scratchpad special"
 "Mod+Shift+W" = "window-restore-from-scratchpad special"
 # Show scratchpad members one at a time, cycling — no overlapping windows
-"Mod+Alt+Space" = "scratchpad-window-show-next special"
+"Mod+Alt+Space" = "scratchpad-focus-next special"
 
 [include.optional]
 files = ["noctalia.toml"]
