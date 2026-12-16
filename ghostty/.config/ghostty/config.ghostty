@@ -6,7 +6,6 @@
 # ==========================================
 
 # Theme
-theme = noctalia
 
 # Colors
 background = #000000
@@ -66,3 +65,4 @@ keybind = shift+enter=text:\x1b\r
 quick-terminal-position = bottom
 quick-terminal-size = 40%,100%
 quick-terminal-screen = mouse
+theme = noctalia

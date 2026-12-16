@@ -17,6 +17,7 @@ bluez
 bluez-utils
 btop
 chromium
+cmake
 cmatrix
 codegraph-bin
 cpupower
@@ -47,6 +48,7 @@ git-delta
 git-filter-repo
 gnome-themes-extra
 go
+godot
 goverlay
 gptfdisk
 gpu-screen-recorder-gtk
