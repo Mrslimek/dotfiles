@@ -1,0 +1,9 @@
+[Unit]
+Description=Swap file for hibernation
+
+[Swap]
+What=/swapfile-hibernate
+Priority=10
+
+[Install]
+WantedBy=swap.target

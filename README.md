@@ -28,3 +28,7 @@ intentionally leaves that file alone. `--no-folding` prevents the generated
 file from being linked indirectly through the containing directory. Existing
 regular files at other target paths must be reconciled before Stow can create
 its links.
+
+The system-wide zram and hibernation configuration is in
+[`hibernation/`](hibernation/README.md). Its deployment requires a prepared
+swap file and root access; see the package README before applying it.

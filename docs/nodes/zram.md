@@ -9,11 +9,12 @@ status: done
 
 ## Role
 
-Creates a compressed RAM swap device (zram0) at boot instead of disk swap.
+Creates a compressed RAM swap device (zram0) at boot, alongside a disk swap file used for hibernation.
 
 ## Facts
 
-- zram0 active; no disk swap on this machine
+- zram0 is 4 GiB with priority 100; `/swapfile-hibernate` is 16 GiB with priority 10.
+- Hibernation configuration and deployment: `hibernation/README.md`.
 
 ## Links
 
