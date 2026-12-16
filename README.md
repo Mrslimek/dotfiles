@@ -9,3 +9,22 @@ They can be installed using pacman with this command:
 ```bash
 sudo pacman -S --needed - < pkglist.txt
 ```
+
+To deploy the Umbriel configuration and its session startup files:
+
+```bash
+cd ~/dotfiles
+stow --no-folding -t "$HOME" umbriel
+```
+
+The package installs Umbriel's configuration, scratchpad startup script, and
+KeePassXC's XDG autostart entry. It expects Python 3, Noctalia, Ghostty,
+Luciole, Euphonica, Zen Browser, and KeePassXC to be installed. The `special`,
+`browser`, and `passwords` scratchpads are bound to Super+S, Super+B, and
+Super+K. Luciole's scratchpad window starts in `~/Projects`.
+
+Noctalia generates `~/.config/umbriel/noctalia.toml` at runtime, so Stow
+intentionally leaves that file alone. `--no-folding` prevents the generated
+file from being linked indirectly through the containing directory. Existing
+regular files at other target paths must be reconciled before Stow can create
+its links.

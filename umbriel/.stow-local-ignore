@@ -1,0 +1,5 @@
+# Noctalia generates this palette in the active config directory.
+noctalia\.toml
+README\.md
+\.bak$
+htop_history

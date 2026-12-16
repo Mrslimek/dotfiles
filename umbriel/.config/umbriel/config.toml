@@ -10,7 +10,7 @@
 
 [general]
 mod_key = "Super"
-autostart = ["noctalia"]
+autostart = ["noctalia", 'python3 "${XDG_CONFIG_HOME:-$HOME/.config}/umbriel/start-scratchpad.py"', "zen-browser"]
 xwayland = true
 # Closest counterpart to Hyprland's force_zero_scaling.
 xwayland_native_resolution = true
@@ -68,6 +68,10 @@ shortcut_keys = "1234567890"
 # Input
 # ---------------------------------------------------------------------------
 
+[input]
+# Resize tiled windows by dragging their shared edge with the primary button.
+tiled_edge_resize = true
+
 [input.keyboard]
 layout = "us,ru"
 options = "grp:win_space_toggle"
@@ -79,6 +83,8 @@ sensitivity = 0.1
 
 [input.touchpad]
 tap = true
+# Double-tap and keep the finger down to drag tile borders without a button.
+tap_and_drag = true
 natural_scroll = true
 accel_profile = "adaptive"
 sensitivity = 0.1
@@ -187,6 +193,49 @@ curve = "spring:1,900"
 
 [[scratchpad]]
 name = "special"
+capture_launches = false
+proportional_size = true
+layout.mode = "master"
+layout.master.position = "left"
+layout.master.default_width_fraction = 0.5
+layout.master.new_on_top = false
+layout.master.new_becomes_master = false
+
+[[scratchpad]]
+name = "passwords"
+capture_launches = false
+hide_when_empty = true
+layout.mode = "master"
+
+[[scratchpad]]
+name = "browser"
+spawn_when_empty = "zen-browser"
+capture_launches = false
+hide_when_empty = true
+layout.mode = "master"
+
+[[window_rule]]
+match.app_id = "^zen$"
+default_scratchpad = "browser"
+default_floating = false
+
+[[window_rule]]
+match.app_id = "^org[.]keepassxc[.]KeePassXC$"
+default_scratchpad = "passwords"
+default_floating = false
+
+# The startup script waits for Ghostty to take the master area, then adds
+# Euphonica and Luciole to the stack from top to bottom.
+# A separate Ghostty class keeps Mod+T terminals on the regular workspace.
+[[window_rule]]
+match.app_id = "^com[.]viktor[.]ScratchpadGhostty$"
+default_scratchpad = "special"
+default_floating = false
+
+[[window_rule]]
+match.app_id = "^io[.]github[.]htkhiem[.]Euphonica$"
+default_scratchpad = "special"
+default_floating = false
 
 # ---------------------------------------------------------------------------
 # Window rules
@@ -238,7 +287,7 @@ default_floating_size_px = { width = 1280, height = 720 }
 "Mod+T" = "spawn ghostty"
 "Mod+grave" = "spawn ghostty +toggle-quick-terminal"
 "Mod+F" = "spawn luciole"
-"Mod+B" = "spawn zen-browser"
+# "Mod+B" = "spawn zen-browser"
 
 # Vicinae
 "Mod+A" = "spawn vicinae toggle"
@@ -305,9 +354,13 @@ default_floating_size_px = { width = 1280, height = 720 }
 
 # Special workspace -> named scratchpad
 "Mod+S" = "scratchpad-toggle special"
+"Mod+B" = "scratchpad-toggle browser"
+"Mod+Shift+B" = "window-move-to-scratchpad browser"
+"Mod+K" = "scratchpad-toggle passwords"
+"Mod+Shift+K" = "window-move-to-scratchpad passwords"
 "Mod+Shift+S" = "window-move-to-scratchpad special"
 "Mod+Shift+W" = "window-restore-from-scratchpad special"
-# Show scratchpad members one at a time, cycling — no overlapping windows
+# Cycle keyboard focus between visible scratchpad members.
 "Mod+Alt+Space" = "scratchpad-focus-next special"
 
 [include.optional]
